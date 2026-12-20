@@ -11,6 +11,8 @@ Welcome to sir.sh documentation! This directory contains comprehensive guides fo
 - **[Testing](testing.md)** - Testing strategy and writing tests
 - **[Quick Start](QUICKSTART.md)** - Get up and running in 5 minutes
 
+- **[Local briefing and routines](local-briefing.md)** — Preview recurring checks, investigate failures and retire a schedule
+
 ### Future Enhancements
 
 The `future/` directory contains detailed specifications for planned features:
